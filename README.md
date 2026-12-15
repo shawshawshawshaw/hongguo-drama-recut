@@ -6,6 +6,8 @@
 
 ▶ **在线观看完整成片：** https://shawshawshawshaw.github.io/hongguo-drama-recut/
 
+💬 **咨询 / 定制 / 交流：** 扫码加微信，见文末 [联系作者](#联系作者)
+
 <img src="docs/gifs/guimi-yanhong.gif" width="270"> &nbsp; <img src="docs/gifs/beijing-hugu.gif" width="270">
 
 封面墙（8 部示例短剧）：
@@ -412,6 +414,19 @@
 - **本项目仅供学习研究，使用者自行承担由此产生的一切责任。**
 
 ---
+
+## 联系作者
+
+使用中遇到问题、想定制功能、做类似的自动化工具，或者单纯想交流讨论，欢迎扫码加微信（备注「GitHub」），也可以进交流群。
+
+<table>
+<tr>
+<td align="center"><img src="docs/contact/wechat.jpg" width="200"><br>个人微信（咨询 / 定制）</td>
+<td align="center"><img src="docs/contact/wechat-group.jpg" width="200"><br>微信交流群</td>
+</tr>
+</table>
+
+> 群二维码 7 天有效，过期请加个人微信，拉你进群。
 
 ## License
 

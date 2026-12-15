@@ -1,0 +1,10 @@
+# 注意：ffmpeg、whisper.cpp（whisper-cli）不是 pip 包，需另行安装；playwright 安装后还需执行 playwright install chromium
+edge-tts
+playwright
+pycryptodome
+
+# 可选：本地 Kokoro TTS（tts/）
+kokoro
+torch
+numpy
+soundfile

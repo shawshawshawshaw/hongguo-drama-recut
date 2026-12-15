@@ -1,0 +1,50 @@
+# 本地配置（含 api key）
+config.json
+
+# 浏览器登录数据
+浏览器数据/
+
+# 运行产物目录
+workspace/
+
+# 背景音乐（只保留占位文件）
+music/*
+!music/.gitkeep
+
+# 字体文件（第三方字体，请自行放入）
+fonts/
+
+# whisper 模型文件
+models/
+
+# 成片输出目录
+*_推广/
+
+# 音视频文件
+*.mp4
+*.mp3
+*.wav
+*.m4a
+
+# 日志
+*.log
+
+# Python 缓存
+__pycache__/
+
+# macOS 系统文件
+.DS_Store
+
+# 自动流程记录
+自动记录.json
+
+# 发布记录
+发布记录/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 效果展示素材需要提交
+!docs/
+!docs/**

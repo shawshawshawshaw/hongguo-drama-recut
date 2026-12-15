@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  定时检查审核并发布回填（每 30 分钟运行一次 auto.py check）。
+  用法：把 /path/to/hongguo-drama-recut 替换为你的仓库绝对路径，
+  改名为 com.example.hongguo-check.plist 后复制到 ~/Library/LaunchAgents/，
+  然后执行 launchctl load ~/Library/LaunchAgents/com.example.hongguo-check.plist
+-->
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.example.hongguo-check</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/bin/python3</string>
+		<string>-W</string>
+		<string>ignore</string>
+		<string>/path/to/hongguo-drama-recut/auto.py</string>
+		<string>check</string>
+	</array>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+	</dict>
+	<key>StartInterval</key>
+	<integer>1800</integer>
+	<key>StandardOutPath</key>
+	<string>/path/to/hongguo-drama-recut/workspace/自动检查.log</string>
+	<key>StandardErrorPath</key>
+	<string>/path/to/hongguo-drama-recut/workspace/自动检查.log</string>
+</dict>
+</plist>

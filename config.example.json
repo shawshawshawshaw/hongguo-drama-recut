@@ -1,0 +1,11 @@
+{
+  "api_url": "https://your-llm-endpoint.example.com/v1/chat/completions",
+  "api_key": "sk-your-api-key",
+  "model": "your-model-name",
+  "whisper_model": "models/ggml-large-v3-turbo.bin",
+  "whisper_cli": "whisper-cli",
+  "max_episodes": 10,
+  "tts_voice": "zh-CN-YunxiNeural",
+  "work_dir": "workspace",
+  "local_tts_python": ""
+}

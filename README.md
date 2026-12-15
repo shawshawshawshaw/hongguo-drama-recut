@@ -1,5 +1,7 @@
 # hongguo-drama-recut
 
+**简体中文** | [English](README.en.md)
+
 短剧解说混剪 + 自动封面 + 自动发布工具，面向红果短剧推广场景，仅供学习研究。
 
 ## 效果展示
@@ -157,7 +159,8 @@
     ├── requirements.txt        Python 依赖
     ├── .gitignore
     ├── LICENSE
-    └── README.md
+    ├── README.md               中文说明
+    └── README.en.md            英文说明
 
 以下目录和文件由使用者自行创建，或在运行时生成，不纳入版本库：
 

@@ -47,7 +47,7 @@
 - **自动找剧**：在番茄达人中心 → 红果漫剧 → 最新上架里，挑选还没做过的剧。可以按女频、男频或全部筛选，并根据自动记录和申词记录去重。
 - **下载**：自动下载前 `max_episodes` 集（默认 10 集）。免费集数太少的剧会自动跳过。
 - **台词识别**：用 whisper.cpp（`whisper-cli` + ggml 模型）在本机识别，得到逐句时间戳。识别结果会缓存，重跑时不会重新识别。
-- **AI 解说与别名**：调用 OpenAI 兼容接口，生成以下内容：
+- **AI 解说与别名**：调用 OpenAI 兼容的 Chat Completions 接口（`config.json` 的 `api_url`），可替换为任意兼容服务，生成以下内容：
   - 解说词和片段表
   - 批注点评
   - 4～5 字的别名候选
@@ -168,6 +168,18 @@
 
 ---
 
+## 运行环境
+
+- **macOS（Apple Silicon）**：实测可用。
+- **Linux**：理论可用，但未完整测试，需自行安装 ffmpeg、Chrome、中文字体等。
+- **Windows**：暂不支持原生运行，建议使用 WSL2。
+
+原因如下：
+- `fcntl` 文件锁（`make_cuts.py`、`tts/local_tts.py`、`auto.py`）在 Windows 下不可用。
+- `发布.py` 的「从 Chrome 导入登录」依赖 macOS 钥匙串（`security` 命令）。
+- `make_cuts.py` 在 edge-tts 失败时用 macOS `say` 兜底配音。
+- 启动器为 AppleScript，定时任务为 launchd。
+
 ## 环境依赖与安装
 
 ### 1. 基础环境
@@ -181,7 +193,7 @@
 
       brew install ffmpeg
 
-- **字体**：字幕和封面使用 Noto Sans CJK SC Black 字体，文件名必须为 `NotoSansCJKsc-Black.otf`，放到仓库根目录的 `fonts/` 目录下（`fonts/NotoSansCJKsc-Black.otf`）。解说字幕由 ffmpeg/libass 按字体名「Noto Sans CJK SC Black」查找，所以还需要把这个字体安装到系统里（macOS 双击字体文件安装即可）。该字体为第三方字体，请自行下载并确认其授权。
+- **字体**：字幕和封面使用 Noto Sans CJK SC Black 字体，文件名必须为 `NotoSansCJKsc-Black.otf`，放到仓库根目录的 `fonts/` 目录下（`fonts/NotoSansCJKsc-Black.otf`）。解说字幕由 ffmpeg/libass 按字体名「Noto Sans CJK SC Black」查找，所以还需要把这个字体安装到系统里（macOS 双击字体文件安装即可）。该字体为 Noto Sans CJK SC，采用 SIL Open Font License 1.1 授权，可免费使用与再分发；本仓库不附带字体文件，请自行下载：https://github.com/notofonts/noto-cjk
 
 ### 2. whisper.cpp
 
@@ -427,6 +439,10 @@
 </table>
 
 > 群二维码 7 天有效，过期请加个人微信，拉你进群。
+
+## 友情链接
+
+[LINUX DO](https://linux.do) — 一个新的理想型社区。
 
 ## License
 
